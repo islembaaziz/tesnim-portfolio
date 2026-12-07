@@ -1,0 +1,3 @@
+import { projects } from "@/data/projects";
+import { ProjectCard } from "@/components/project-card";
+export default function ProjectsPage() { return <main id="contenu" className="container-wide py-20"><p className="eyebrow">Portfolio</p><h1 className="mt-4 max-w-3xl font-display text-5xl font-bold">Des projets construits pour rendre les données lisibles.</h1><p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">Chaque étude de cas présente une démarche, les outils mobilisés et le niveau de preuve disponible.</p><div className="mt-12 grid gap-5">{projects.map(project => <ProjectCard key={project.slug} project={project}/>)}</div></main> }

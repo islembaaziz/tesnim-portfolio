@@ -1,0 +1,2 @@
+import { ArrowUpRight } from "lucide-react";
+export function Footer() { return <footer className="border-t border-slate-200 bg-white"><div className="container-wide flex flex-col gap-4 py-8 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between"><span>© 2026 Tesnim Ben Khemis</span><a className="flex items-center gap-1 font-semibold text-slate-700 hover:text-blue-600" href="https://www.linkedin.com/in/tesnim-benkhemis">LinkedIn <ArrowUpRight size={14}/></a></div></footer> }
