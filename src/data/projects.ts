@@ -10,16 +10,18 @@ export const projects: Project[] = [
     grade: "16/20",
     description: "Conception d'une solution décisionnelle associant structuration de données financières, tableaux de bord Power BI et analyse prédictive.",
     technologies: ["Power BI", "Python", "SSIS", "SSMS", "Keras"],
+    label: "Rapport Power BI",
     featured: true,
     coverImage: "/images/projects/performance-financiere/09-bilan-comptable.png",
   },
   {
     slug: "prevision-series-temporelles",
-    title: "Analyse et prévision de séries temporelles",
+    title: "Analyse et prévision du prix du pétrole Brent",
     category: "Analyse prédictive",
     date: "Mars 2026",
-    description: "Exploration de séries temporelles, analyse de la stationnarité et de la saisonnalité, puis comparaison de modèles statistiques de prévision.",
+    description: "Analyse de l'évolution du prix du pétrole Brent, étude des tendances et de la saisonnalité, puis modélisation statistique pour la prévision des séries temporelles.",
     technologies: ["Python", "Pandas", "NumPy", "Statsmodels", "Matplotlib"],
+    label: "Analyse prédictive avec Python",
     coverImage: "/images/projects/series-temporelles/06-prevision-arima.png",
   },
   {
@@ -30,6 +32,7 @@ export const projects: Project[] = [
     context: "Stage PFE de licence — Boomsnap",
     description: "Développement d'un tableau de bord interactif permettant de suivre les vues, les interactions et les taux d'engagement.",
     technologies: ["React", "Chart.js", "Node.js", "MongoDB", "Tailwind CSS"],
+    label: "Tableau de bord interactif",
     coverImage: "/images/projects/boomsnap/dashboard-administration.png",
   },
 ];

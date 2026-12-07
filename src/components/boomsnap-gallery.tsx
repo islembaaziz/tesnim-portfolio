@@ -14,8 +14,8 @@ export function BoomSnapGallery() {
 
   return <section className="not-prose mt-8" aria-labelledby="boomsnap-gallery-title">
     <div className="flex flex-wrap items-end justify-between gap-4">
-      <div><p className="text-xs font-bold uppercase tracking-wider text-blue-600">Captures fournies</p><h3 id="boomsnap-gallery-title" className="mt-2 text-2xl font-bold text-slate-900">Interface et suivi de l'engagement</h3></div>
-      <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500">2 captures reçues</span>
+      <div><p className="text-xs font-bold uppercase tracking-wider text-blue-600">Interface du projet</p><h3 id="boomsnap-gallery-title" className="mt-2 text-2xl font-bold text-slate-900">Interface et suivi de l'engagement</h3></div>
+      <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500">2 vues du tableau de bord</span>
     </div>
     <div className="mt-6 grid gap-5 lg:grid-cols-[1fr_250px]">
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">

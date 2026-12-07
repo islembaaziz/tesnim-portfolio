@@ -1159,3 +1159,223 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+
+# PORTFOLIO V2 — PROFESSIONAL AUDIT AND REFINEMENT
+
+Review the existing Next.js portfolio deployed at:
+
+https://benkhemistesnim.netlify.app/
+
+Do not rebuild the application from scratch. Preserve the existing visual identity, working components, project screenshots and routing architecture.
+
+The objective is to refine the website into a recruiter-ready Business Intelligence portfolio.
+
+## 1. Remove all developer-facing content
+
+Audit every publicly accessible page.
+
+Remove or rewrite all references to:
+
+- Assets received.
+- Missing screenshots.
+- Internal directories such as public/images.
+- Source documents and project briefs.
+- Missing evidence.
+- Unavailable resources.
+- Implementation instructions.
+- Placeholder documentation.
+
+The public website must read as a finished professional portfolio, not an application under development.
+
+Preserve factual accuracy without displaying internal editorial disclaimers unnecessarily.
+
+## 2. Improve the homepage hero
+
+Make the candidate's full name clearly visible.
+
+Use the following hierarchy:
+
+Tesnim Ben Khemis
+
+Data Analytics & Business Intelligence
+
+Donner du sens aux données pour éclairer les décisions.
+
+Keep the internship availability and existing contact actions.
+
+Use the actual financial Power BI dashboard screenshot as the main hero visual rather than relying exclusively on a conceptual pipeline.
+
+Maintain an elegant and uncluttered composition.
+
+## 3. Improve project cards
+
+Use specific labels for each project:
+
+- Financial project: Rapport Power BI.
+- Forecasting project: Analyse prédictive avec Python.
+- Boomsnap project: Tableau de bord interactif.
+
+Do not label every project screenshot as a Power BI capture.
+
+Rename the forecasting project:
+
+Analyse et prévision du prix du pétrole Brent
+
+Update its description:
+
+Analyse de l'évolution du prix du pétrole Brent, étude des tendances et de la saisonnalité, puis modélisation statistique pour la prévision des séries temporelles.
+
+Use an actual forecasting chart as its cover image.
+
+## 4. Add a dedicated technical skills section
+
+Create a visually structured section titled « Compétences techniques ».
+
+Organize skills into five groups:
+
+Business Intelligence:
+Power BI, DAX, Power Query, KPI, tableaux de bord.
+
+Analyse de données:
+Python, Pandas, NumPy, Excel, Matplotlib.
+
+Architecture et intégration:
+SQL, ETL, Data Warehouse, SSIS, SSMS, Talend.
+
+Analyse prédictive:
+Keras, Statsmodels, ARMA, ARIMA, SARIMA.
+
+Développement et visualisation:
+React, Chart.js, TypeScript, Node.js, MongoDB.
+
+Prioritize Business Intelligence and data architecture.
+
+Do not introduce proficiency percentages.
+
+## 5. Refine the financial performance case study
+
+Preserve the actual dashboard screenshots and gallery.
+
+Replace « 9 captures reçues » with « 9 vues du rapport à explorer ».
+
+Add dedicated sections:
+
+- Préparation et structuration des données.
+- Architecture décisionnelle.
+- Conception des tableaux de bord.
+- Indicateurs et analyses.
+- Analyse prédictive.
+- Contribution personnelle.
+- Applications possibles aux données énergétiques.
+
+Add a data model screenshot if one is available.
+
+Clearly explain the purpose of each dashboard instead of only listing its financial indicators.
+
+Rewrite the predictive analytics section naturally:
+
+« Le projet intègre une démarche de modélisation prédictive avec Keras, associée à des métriques d'évaluation telles que le RMSE et le MAPE. »
+
+Do not invent numerical results.
+
+## 6. Improve the Brent forecasting case study
+
+Remove the conceptual placeholder from the project hero.
+
+Replace it with an existing real chart.
+
+Structure the case study around:
+
+1. Contexte et problématique.
+2. Analyse historique du prix du Brent.
+3. Exploration des tendances et de la saisonnalité.
+4. Étude de la stationnarité et test ADF.
+5. Transformation de la série.
+6. Modélisation ARMA, ARIMA et SARIMA.
+7. Évaluation des prévisions.
+8. Visualisation des résultats.
+9. Apprentissages.
+
+Inspect the existing screenshots to identify actual results.
+
+Only extract numerical results when they are clearly legible and verifiable.
+
+Explain the relevance of forecasting in the context of energy markets without claiming experience in building thermal simulations.
+
+## 7. Improve the Boomsnap case study
+
+Replace generic data cleaning and model comparison objectives with:
+
+- Centraliser les indicateurs d'engagement.
+- Développer des visualisations interactives.
+- Faciliter la consultation des statistiques.
+- Améliorer la lisibilité des informations.
+- Faciliter l'administration de la plateforme événementielle.
+
+Preserve the existing screenshots, provided they are authorized for public use.
+
+Remove duplicated technology sections.
+
+## 8. Complete the education section
+
+Add both degrees:
+
+Master en Business Analytics
+ESPRIT School of Business
+2025–2027 — En cours
+
+Licence en Business Computing
+ESPRIT School of Business
+2022–2025
+Spécialité : Business Information Systems
+
+Use a clean academic timeline.
+
+## 9. Strengthen relevance to the target internship
+
+Add a concise section titled:
+
+« Mettre la Business Intelligence au service des enjeux énergétiques »
+
+Suggested content:
+
+« Mes compétences en structuration des données, en conception de tableaux de bord et en analyse prédictive sont transposables à différents domaines, notamment à la centralisation de résultats de simulation, à la comparaison de scénarios et à l'analyse de projections énergétiques. »
+
+Do not present these possible applications as completed professional missions.
+
+Highlight her existing experience assisting users with digital services at STB Banque.
+
+## 10. Polish the user experience
+
+Verify:
+
+- Desktop and mobile navigation.
+- Active navigation states.
+- Dashboard gallery category filters.
+- Fullscreen image previews.
+- Keyboard navigation.
+- CV download.
+- LinkedIn links.
+- Email contact.
+- Responsive typography.
+- Image readability.
+- Consistent French terminology.
+- Empty resource sections hidden automatically.
+- Unique SEO metadata for each project.
+
+Use French terminology consistently throughout the interface.
+
+## 11. Final quality assurance
+
+Run the production build, linting and TypeScript checks.
+
+Test the deployed application at 360px, 390px, 768px, 1024px and 1440px.
+
+Check for broken images, horizontal overflow, console errors and invalid links.
+
+Run Lighthouse audits and address significant accessibility, SEO and performance issues.
+
+Do not fabricate project achievements or replace authentic screenshots with AI-generated visuals.
+
+Deliver the updated working application, not just a list of recommendations.

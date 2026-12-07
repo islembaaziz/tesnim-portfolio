@@ -7,6 +7,7 @@ export type Project = {
   grade?: string;
   description: string;
   technologies: string[];
+  label: string;
   featured?: boolean;
   coverImage?: string;
 };

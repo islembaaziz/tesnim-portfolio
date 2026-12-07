@@ -1,1 +1,14 @@
-export function VisualPipeline() { return <div className="grid-paper card relative overflow-hidden p-5 sm:p-7"><div className="mb-7 flex items-center justify-between"><span className="rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-blue-700">Projet mis en avant</span><span className="text-xs text-slate-400">Power BI · 2026</span></div><div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><div className="mb-4 flex items-center justify-between"><span className="text-xs font-bold text-slate-500">DATA TO DECISION</span><span className="h-2 w-2 rounded-full bg-teal-500"/></div><div className="space-y-3">{[["Sources", "Rapports financiers", "bg-blue-100 text-blue-700"], ["Préparer", "Nettoyage · ETL", "bg-teal-100 text-teal-700"], ["Restituer", "Tableaux de bord", "bg-slate-900 text-white"]].map(([a,b,c], i) => <div className="flex items-center gap-3" key={a}><span className={`grid h-9 w-9 place-items-center rounded-lg text-xs font-bold ${c}`}>{String(i+1).padStart(2,"0")}</span><div><p className="m-0 text-xs font-bold text-slate-900">{a}</p><p className="m-0 text-xs text-slate-500">{b}</p></div>{i < 2 && <span className="ml-auto text-slate-300">→</span>}</div>)}</div></div><div className="mt-6 flex flex-wrap gap-2">{["Power BI", "SQL", "Python"].map(x => <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600" key={x}>{x}</span>)}</div></div> }
+import Image from "next/image";
+import { BarChart3 } from "lucide-react";
+
+export function VisualPipeline() {
+  return <div className="hero-portrait relative min-h-[460px] overflow-hidden sm:min-h-[560px]" aria-label="Portrait de Tesnim Ben Khemis entouré de ses technologies d'analyse">
+    <div className="hero-portrait-glow" aria-hidden="true" />
+    <div className="hero-portrait-grid" aria-hidden="true" />
+    <Image src="/images/profile/tesnim-portrait.png" alt="Tesnim Ben Khemis, étudiante en Business Analytics" width={460} height={528} priority className="hero-portrait-image absolute bottom-0 left-1/2 z-10 w-[min(460px,92%)] object-contain object-bottom" />
+    <div className="floating-tech floating-tech-powerbi" aria-label="Power BI"><span className="powerbi-mark" aria-hidden="true"><i /><i /><i /></span><span>Power BI</span></div>
+    <div className="floating-tech floating-tech-python" aria-label="Python"><span className="python-mark" aria-hidden="true">Py</span><span>Python</span></div>
+    <div className="floating-tech floating-tech-sql" aria-label="SQL"><span className="sql-mark" aria-hidden="true">SQL</span><span>SQL</span></div>
+    <div className="floating-chart" aria-hidden="true"><BarChart3 size={18} /><span /><span /><span /></div>
+  </div>;
+}

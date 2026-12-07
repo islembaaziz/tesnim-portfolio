@@ -4,8 +4,10 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://benkhemistesnim.netlify.app"),
   title: "Tesnim Ben Khemis | Data Analytics & Business Intelligence",
   description: "Étudiante en master Business Analytics, spécialisée dans l'analyse de données, Power BI et la Business Intelligence. Disponible pour un stage PFE dès février 2027.",
+  alternates: { canonical: "/" },
   openGraph: { title: "Tesnim Ben Khemis | Data Analytics & Business Intelligence", description: "Portfolio de Tesnim Ben Khemis", type: "website" },
 };
 

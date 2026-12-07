@@ -8,12 +8,11 @@ export const profile = {
 };
 
 export const skills = [
-  { title: "Business Intelligence", icon: "▦", items: ["Power BI", "DAX", "Power Query", "Tableaux de bord", "KPI"] },
-  { title: "Analyse de données", icon: "⌁", items: ["Python", "Pandas", "NumPy", "Matplotlib", "Excel", "Statistiques descriptives"] },
-  { title: "Data Engineering", icon: "↗", items: ["ETL", "Data Warehouse", "SSIS", "SSMS", "Talend"] },
+  { title: "Business Intelligence", icon: "▦", items: ["Power BI", "DAX", "Power Query", "KPI", "Tableaux de bord"] },
+  { title: "Analyse de données", icon: "⌁", items: ["Python", "Pandas", "NumPy", "Excel", "Matplotlib"] },
+  { title: "Architecture et intégration", icon: "↗", items: ["SQL", "ETL", "Data Warehouse", "SSIS", "SSMS", "Talend"] },
   { title: "Analyse prédictive", icon: "◌", items: ["Keras", "Statsmodels", "ARMA", "ARIMA", "SARIMA"] },
-  { title: "Bases de données", icon: "⊞", items: ["SQL", "Oracle", "MongoDB"] },
-  { title: "Développement web", icon: "‹/›", items: ["JavaScript", "TypeScript", "React", "Node.js", "Express.js", "Tailwind CSS", "Chart.js", "GitHub", "Postman"] },
+  { title: "Développement et visualisation", icon: "‹/›", items: ["React", "Chart.js", "TypeScript", "Node.js", "MongoDB"] },
 ];
 
 export const experience = [
