@@ -30,6 +30,7 @@ export const projects: Project[] = [
     context: "Stage PFE de licence — Boomsnap",
     description: "Développement d'un tableau de bord interactif permettant de suivre les vues, les interactions et les taux d'engagement.",
     technologies: ["React", "Chart.js", "Node.js", "MongoDB", "Tailwind CSS"],
+    coverImage: "/images/projects/boomsnap/dashboard-administration.png",
   },
 ];
 
