@@ -27,6 +27,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (!project) notFound();
   const financial = slug === "performance-financiere";
   const boomsnap = slug === "dashboard-engagement";
+  const creditAnalysis = slug === "analyse-credit-power-bi";
 
   return <main id="contenu">
     <section className="container-wide max-w-5xl py-16">
@@ -40,10 +41,10 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     <section className="container-wide grid max-w-5xl gap-12 pb-24 lg:grid-cols-[1fr_280px]">
       <article className="prose prose-slate max-w-none">
         <h2>Contexte et problématique</h2>
-        <p>{financial ? "Les informations financières peuvent être distribuées entre plusieurs documents et sources, ce qui rend la comparaison et l'analyse difficiles. Le projet vise à structurer ces données et à rendre la performance financière plus lisible grâce à une solution décisionnelle centralisée." : boomsnap ? "Dans le cadre du stage PFE de licence chez Boomsnap, le projet répond au besoin de regrouper les informations d'une plateforme événementielle et d'en faciliter la consultation depuis une interface d'administration." : "Le projet porte sur l'analyse de l'évolution du prix du pétrole Brent afin de mieux comprendre les tendances, la saisonnalité et les conditions nécessaires à une démarche de prévision des séries temporelles."}</p>
+        <p>{financial ? "Les informations financières peuvent être distribuées entre plusieurs documents et sources, ce qui rend la comparaison et l'analyse difficiles. Le projet vise à structurer ces données et à rendre la performance financière plus lisible grâce à une solution décisionnelle centralisée." : boomsnap ? "Dans le cadre du stage PFE de licence chez Boomsnap, le projet répond au besoin de regrouper les informations d'une plateforme événementielle et d'en faciliter la consultation depuis une interface d'administration." : creditAnalysis ? "Ce projet exploite des données relatives aux demandes de crédit bancaire afin d'étudier les profils des clients selon plusieurs critères et de rendre les informations utiles à la décision plus lisibles." : "Le projet porte sur l'analyse de l'évolution du prix du pétrole Brent afin de mieux comprendre les tendances, la saisonnalité et les conditions nécessaires à une démarche de prévision des séries temporelles."}</p>
 
         <h2>Objectifs</h2>
-        <ul>{(financial ? ["Collecter et structurer les données financières.", "Centraliser les informations dans un environnement analytique.", "Suivre les principaux indicateurs financiers.", "Comparer les performances des entreprises.", "Explorer les tendances et les possibilités de prévision."] : boomsnap ? ["Centraliser les indicateurs d'engagement.", "Développer des visualisations interactives.", "Faciliter la consultation des statistiques.", "Améliorer la lisibilité des informations.", "Faciliter l'administration de la plateforme événementielle."] : ["Analyser l'historique du prix du Brent.", "Explorer les tendances et la saisonnalité.", "Étudier la stationnarité de la série.", "Comparer des modèles de prévision."]).map((item) => <li key={item}>{item}</li>)}</ul>
+        <ul>{(financial ? ["Collecter et structurer les données financières.", "Centraliser les informations dans un environnement analytique.", "Suivre les principaux indicateurs financiers.", "Comparer les performances des entreprises.", "Explorer les tendances et les possibilités de prévision."] : boomsnap ? ["Centraliser les indicateurs d'engagement.", "Développer des visualisations interactives.", "Faciliter la consultation des statistiques.", "Améliorer la lisibilité des informations.", "Faciliter l'administration de la plateforme événementielle."] : creditAnalysis ? ["Analyser les demandes de crédit bancaire.", "Visualiser les montants de crédit et les profils clients.", "Comparer les données selon l'ancienneté et la catégorie professionnelle.", "Suivre les signalements bancaires et les raisons associées.", "Examiner le ratio dette/revenu pour repérer les profils à risque."] : ["Analyser l'historique du prix du Brent.", "Explorer les tendances et la saisonnalité.", "Étudier la stationnarité de la série.", "Comparer des modèles de prévision."]).map((item) => <li key={item}>{item}</li>)}</ul>
 
         {financial && <>
           <h2>Préparation et structuration des données</h2>
@@ -76,7 +77,22 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <p>Le projet illustre une approche orientée usage : regrouper les informations clés, faciliter la lecture des tendances et rendre les actions d'administration accessibles depuis une même interface.</p>
         </>}
 
-        {!financial && !boomsnap && <>
+        {creditAnalysis && <>
+          <h2>Préparation des données et conception du modèle</h2>
+          <p>Le projet met en pratique la préparation des données dans Power Query, la création de mesures avec DAX et l'organisation d'un modèle permettant de filtrer les demandes de crédit selon les dimensions utiles à l'analyse.</p>
+          <h2>Tableau de bord décisionnel</h2>
+          <p>Le tableau de bord rassemble les informations clients et les indicateurs de crédit dans une interface interactive. Les vues permettent notamment de consulter le nombre total de clients, les mauvais profils, les catégories professionnelles et les raisons associées aux dossiers.</p>
+          <div className="not-prose grid gap-5">
+            <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white"><Image src="/images/projects/analyse-credit/dashboard-credit.png" alt="Tableau de bord Power BI d'analyse des demandes de crédit bancaire" width={1249} height={702} className="h-auto w-full" /><figcaption className="border-t border-slate-200 p-4 text-sm text-slate-500">Vue principale du tableau de bord d'analyse des demandes de crédit.</figcaption></figure>
+            <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white"><Image src="/images/projects/analyse-credit/carte-credit.png" alt="Carte Power BI du montant total des prêts par État et catégorie professionnelle" width={1021} height={700} className="h-auto w-full" /><figcaption className="border-t border-slate-200 p-4 text-sm text-slate-500">Répartition géographique du montant total des prêts par État et catégorie professionnelle.</figcaption></figure>
+          </div>
+          <h2>Indicateurs analysés</h2>
+          <div className="not-prose grid gap-3 sm:grid-cols-2">{["Montant du crédit demandé", "Ancienneté du client", "Signalements bancaires", "Statut du crédit", "Ratio dette/revenu", "Raisons associées aux profils"].map((item) => <div className="rounded-xl bg-slate-100 p-4 text-sm font-semibold text-slate-700" key={item}>{item}</div>)}</div>
+          <h2>Compétences mobilisées</h2>
+          <p>{project.technologies.join(" · ")}</p>
+        </>}
+
+        {!financial && !boomsnap && !creditAnalysis && <>
           <h2>Analyse historique du prix du Brent</h2>
           <p>L'exploration commence par l'observation de l'évolution du prix mensuel, de ses variations et des périodes de hausse ou de baisse visibles dans la série.</p>
           <h2>Exploration des tendances et de la saisonnalité</h2>

@@ -35,6 +35,16 @@ export const projects: Project[] = [
     label: "Tableau de bord interactif",
     coverImage: "/images/projects/boomsnap/dashboard-administration.png",
   },
+  {
+    slug: "analyse-credit-power-bi",
+    title: "Projet d'analyse et de visualisation des données avec Power BI",
+    category: "Business Intelligence · Data Visualization",
+    date: "Projet Power BI",
+    description: "Analyse des demandes de crédit bancaire à travers les montants demandés, l'ancienneté, les signalements bancaires et le ratio dette/revenu afin d'identifier les profils à risque.",
+    technologies: ["Power BI", "Power Query", "DAX", "Data Visualization"],
+    label: "Tableau de bord Power BI",
+    coverImage: "/images/projects/analyse-credit/dashboard-credit.png",
+  },
 ];
 
 export const featuredProject = projects[0];
